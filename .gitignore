@@ -1,0 +1,15 @@
+build/
+
+*.o
+*.a
+*.so
+
+cmake-build-*/
+
+.vscode/
+.idea/
+
+*.log
+
+__pycache__/
+*.pyc
